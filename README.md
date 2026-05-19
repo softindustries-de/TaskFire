@@ -91,7 +91,3 @@ Hier siehst du die Aufgaben, die zu diesem Board gehören oder von einem Unter-B
 - [Optris/Icons](https://github.com/projektanker/icons.avalonia)  
 - [LiteDB](https://www.litedb.org/)  
 - [Velopack](https://velopack.io/)  
-
----
-
-Wenn du willst, kann ich dir daraus auch eine hübsche README.md machen oder das in eine Avalonia-Hilfe-Seite packen. Sag einfach Bescheid!
