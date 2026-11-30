@@ -1,93 +1,85 @@
-﻿# TaskFire  
-Ein To-do-Tool, mit dem du mehrere Boards erstellen kannst. Jedes Board kann Unter-Boards mit eigenen Aufgaben und Kategorien haben. Wenn eine Aufgabe ausgelöst wird, „steigt“ sie bis zum Master-Board auf. Alles wird lokal auf deiner Festplatte gespeichert.
+# TaskFire
 
-[Readme English](https://github.com/FCUnlimited/TaskFire/blob/main/readmeEN.md)
----
+Ein To-do-Programm mit Boards, die Unter-Boards haben können – jedes mit eigenen Aufgaben und Kategorien.
+Wird eine Aufgabe fällig, **fängt sie Feuer** und steigt bis zum obersten Board auf, wo du sie siehst. Alles liegt
+in deinen eigenen Dateien, ohne Server.
 
-## Die Hauptansicht  
-**Gesamtübersicht**  
-![grafik](https://github.com/user-attachments/assets/499ae332-4547-44e6-af34-65b1a16c9b42)
+[Readme English](readmeEN.md) · [Download (Releases)](https://github.com/FCUnlimited/TaskFire/releases/latest)
 
----
+![Hauptansicht mit Boards, Aufgaben und Editor](images/main.png)
 
-### Boards  
-![grafik](https://github.com/user-attachments/assets/01d2432c-43ce-4522-a0f6-20f9335ee7f9)
+## So funktioniert es
 
-#### Menü  
-Oben siehst du ein Menü, mit dem du zwischen folgenden Ansichten wechseln kannst:
-- Board-Ansicht  
-- Einstellungen  
+- **Boards** in einem Baum, z. B. Privat › Haus › Garten. Jedes Board hat Kategorien (Backlog, Diese Woche,
+  Warten auf …), die Aufgaben darin sind nach Wichtigkeit sortiert.
+- **Feuer**: Erreicht eine Aufgabe ihre Erinnerung oder ihr Fälligkeitsdatum, brennt sie (🔥) und steigt bis zum
+  obersten Board auf – oder bis zu einem Board, das als Löschstelle markiert ist. Neue Feuer zeigt das Board mit
+  einer blauen Zahl, frisch angekommene Aufgaben mit 🚨.
+- **Zurückschicken** (↩) löscht das Feuer und legt die Aufgabe in eine Kategorie ihres Boards zurück; die
+  Schnellwahl verschiebt die Erinnerung (morgen, nächste Woche …).
 
-#### Board-Panel  
-Direkt darunter sind die Boards aufgelistet – in diesem Beispiel aus zwei unterschiedlichen, lokal gespeicherten Datenbanken.  
-Aufgaben, die auf einem Unter-Board „Feuer fangen“, steigen bis zum übergeordneten Board auf, das sie löschen kann.  
-Wenn eine Aufgabe auslöst, zeigt das Board eine blaue Zahl an, die angibt, wie viele neue Aufgaben aktiv sind.
+## Aufgaben
 
-#### Board-Menü  
-Der linke Button öffnet den Board-Editor, in dem du Kategorien und weitere Dinge hinzufügen kannst.  
-Unter dem Board-Panel kannst du ein Board zu einer Datenbank deiner Wahl hinzufügen.  
-Jeder Button zeigt einen Tooltip, wenn du mit der Maus darüberfährst.
+- Titel, Notizen, **Erinnerung** und **Fälligkeit**, **Wichtigkeit** mit 1–5 Sternen
+- **Checkpoints** (Unteraufgaben) zum Abhaken
+- **Links** auf Webseiten, Dateien und Ordner, Anhänge im Datenbank-Ordner; Outlook-Mails per Drag & Drop
+- Kurze IDs wie `B-12` zum Wiederfinden
+- **Suche** über alle Unter-Boards mit Filter „ab X Sternen“, auch in gelöschten Aufgaben – mit Wiederherstellen
 
----
+## Tags
 
-### Tag-Editor  
-![grafik](https://github.com/user-attachments/assets/f3ce61a9-bd75-4a86-9d64-107d27bb0545)
+Checkpoints, die mit einem Zeichen beginnen, werden zu farbigen Tags: z. B. `@Installateur anrufen` für Personen,
+`$Netzteil 60 W` für den Einkauf. Die Tag-Ansicht (#) sammelt alle offenen Punkte je Tag über alle Aufgaben –
+praktisch als Einkaufs- oder Anrufliste.
 
-#### Unteraufgaben  
-Direkt unter dem Titel kannst du Unteraufgaben hinzufügen.  
-Abgeschlossene Unteraufgaben werden automatisch ausgeblendet.  
-Wenn du am Anfang einer Unteraufgabe `#rd`, `#bu`, `#ye` oder `#gn` schreibst, wird sie entsprechend eingefärbt.
+![Tag-Ansicht](images/tags.png)
 
-#### Tags  
-Tag-Kategorien kannst du im Tag-Editor definieren.  
-Die Tag-Kategorie bestimmt die Farbe des Tags.  
-![grafik](https://github.com/user-attachments/assets/01bd8b69-7aa2-46ca-873f-5b09c1d8e90c)  
-Es werden auch Tags vorgeschlagen, die in anderen Aufgaben bereits verwendet wurden.  
-Wenn ein Tag nicht mehr verwendet wird, verschwindet er automatisch aus der Liste.
+## Zusammen arbeiten
 
-#### Priorität  
-Die Priorität bestimmt die Position in der Aufgabenliste und die Farbe des Rahmens.
+- Eine Datenbank kann **geteilt** werden; jede Person trägt auf ihren Geräten ihren Namen ein.
+- **Übergeben an**: Eine Aufgabe geht an eine andere Person, sie landet in deren **Eingang**. Status (offen,
+  übernommen), **Rückfragen** und Antworten laufen über die Aufgabe; bei dir bleibt ein Verweis.
+- **Ich übernehme** für Aufgaben auf geteilten Projekt-Boards.
+- Wird eine übergebene Aufgabe erledigt, bekommt der Auftraggeber Bescheid.
 
-#### Alarmzeit  
-![grafik](https://github.com/user-attachments/assets/983560c0-832b-4520-9f38-8ff7091ab022)  
-Hier kannst du festlegen, wann eine Aufgabe „Feuer fängt“.  
-Wenn das passiert und die Aufgabe im Master-Board erscheint, kannst du einfach mehr Zeit hinzufügen und sie zurück zum ursprünglichen Board schicken.  
-Außerdem erscheint ein Benachrichtigungssymbol in der Taskleiste, das dir zeigt, wie viele neue Aufgaben seit dem letzten Check aktiv wurden.
+## Synchronisierung ohne Server
 
-#### Notizen  
-Ein einfaches Notizfeld und darunter ein Link-Bereich.  
-Wenn du einen Screenshot machst, eine URL oder Datei kopierst – gib einfach einen Namen ein und drücke Enter. Es wird automatisch gespeichert.  
-Ich nutze z. B. ein Makro in Outlook, um einen Link zu einer Mail zu generieren.
+Jedes Gerät schreibt seine eigene Datei in einen Sync-Ordner – Syncthing, OneDrive, Dropbox oder ein
+Netzlaufwerk – und liest die Dateien der anderen. Auch Kategorien und Links, die auf zwei Geräten verschieden
+ergänzt wurden, werden zusammengeführt; nur wirklich verschiedene Änderungen an derselben Stelle zeigt der
+Editor nebeneinander zur Auswahl. Mehrere Datenbanken (z. B. Arbeit und Privat) in eigenen Ordnern sind möglich.
 
-#### Links  
-Unter dem Notizfeld befindet sich eine Liste mit Links.  
-Du kannst einfach irgendeine URL oder sogar einen Screenshot einfügen, einen Namen schreiben – und voilà: ein Link.
+## Benachrichtigungen
 
----
+- Meldung, sobald eine Aufgabe Feuer fängt – einmal, egal auf welchem Gerät du sie zuerst siehst
+- Tray-Symbol und Zahl neuer Aufgaben am Taskleisten-Symbol; Schließen versteckt die App im Tray
 
-### Aufgabenliste  
-![grafik](https://github.com/user-attachments/assets/9a7a189c-f7a0-40d7-a343-296147a35909)  
-Hier siehst du die Aufgaben, die zu diesem Board gehören oder von einem Unter-Board hochgekommen sind.  
-- Das durchgestrichene Alarmsymbol zeigt an, dass kein Alarm gesetzt ist – die Aufgabe wird dich also nicht erinnern.  
-- Die Flamme zeigt, ob die Aufgabe aktiv ist. Wenn ja, wird sie rot dargestellt.  
-- Es kann auch eine blaue Sirene geben, die sichtbar wird, wenn die Aufgabe gerade neu erschienen ist und du sie noch nicht angeklickt hast.
-- Oben rechts ist eine Lupe worüber sich die Suche aktivieren lässt für das jeweilige Board und Unterboards.
+## Handy
 
----
+TaskFire läuft auch auf Android: Boards, Aufgaben und Editor als eigene Seiten, wischen zum Wechseln, die
+Zurück-Taste geht eine Seite zurück.
 
-## Weitere coole Features
+<p>
+  <img src="images/phone-1.png" alt="Aufgabenliste auf dem Handy" width="260">
+  <img src="images/phone-2.png" alt="Editor auf dem Handy" width="260">
+</p>
 
-- Deine Daten bleiben deine Daten – kein Server, kein Risiko  
-- Automatische Update-Funktion  
-- Synchronisation zwischen mehreren Geräten über deine bevorzugte Dateifreigabe-Software wie Dropbox, SharePoint oder mein Favorit: **Syncthing**  
-- Erstellt mit der Power von **AvaloniaUI** – eine Mobile-App ist also nur eine Frage der Zeit  
+## Installation
 
----
+- **Windows**: In den [Releases](https://github.com/FCUnlimited/TaskFire/releases/latest) die
+  `TaskFire_<version>_x64-setup.exe` herunterladen und starten. Updates kommen automatisch (mit Rückfrage,
+  optional auch Vorabversionen).
+- **Android**: APK auf Anfrage.
+
+Unter **Einstellungen** (⚙) den Sync-Ordner, deinen Namen, Schriftgröße und Aufbewahrung gelöschter Aufgaben
+einstellen.
+
+**Von Version 0.x umsteigen**: Version 2 ist eine Neuentwicklung (Tauri statt Avalonia). Bestehende Datenbanken
+werden einmalig übernommen, auf Wunsch mit einem durchsuchbaren Archiv der gelöschten Aufgaben; die alte Version
+bleibt in den Releases verfügbar.
 
 ## Danke an
 
-- [AvaloniaUI](https://avaloniaui.net/)  
-- [ReactiveUI](https://www.reactiveui.net/)  
-- [Optris/Icons](https://github.com/projektanker/icons.avalonia)  
-- [LiteDB](https://www.litedb.org/)  
-- [Velopack](https://velopack.io/)  
+- [Tauri](https://tauri.app/) und [React](https://react.dev/)
+- Version 0.x: [AvaloniaUI](https://avaloniaui.net/), [ReactiveUI](https://www.reactiveui.net/),
+  [LiteDB](https://www.litedb.org/), [Velopack](https://velopack.io/)
