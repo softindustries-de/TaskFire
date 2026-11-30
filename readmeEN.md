@@ -1,77 +1,84 @@
-﻿# TaskFire
-A todo tool which let's you create multiple boards. Each board can have child boards with its own todos and categories. If a todo is triggered it fires up to the master board. All on your local disk.
+# TaskFire
 
-## The Main Screen
-Complete view
-![grafik](https://github.com/user-attachments/assets/499ae332-4547-44e6-af34-65b1a16c9b42)
+A todo app with boards that can have child boards – each with its own todos and categories. When a todo is due
+it **catches fire** and rises to the top board, where you see it. Everything lives in your own files, no server.
 
+[Readme Deutsch](README.md) · [Download (Releases)](https://github.com/FCUnlimited/TaskFire/releases/latest)
 
-### Boards
-![grafik](https://github.com/user-attachments/assets/01d2432c-43ce-4522-a0f6-20f9335ee7f9)
+The app itself is in German.
 
-#### Menu
-Here you see at the top a menu which let you choose between
-- Board View
-- Search View (Comeing)
-- Tag View (Comeing)
-- Settings
+![Main view with boards, todos and editor](images/main.png)
 
-#### Board Panel
-Right below the boards are listed. In this case from two different databases stored local.
-Task which get on fire on a sub board bubble all the way up to the board which can extinguish.
-If a Task fires up the board shows a blue number to indicate the amount of new on fire tasks.
+## How it works
 
-#### Board menu
-The left button opens the board editor where you can add categories and some other stuff.
-Under the board panel you can add a board to a database of your choice.
-Each button has a tooltip if you move the mouse over it.
+- **Boards** in a tree, e.g. Privat › Haus › Garten. Every board has categories (Backlog, this week, waiting for …);
+  the todos in it are sorted by importance.
+- **Fire**: when a todo reaches its reminder or due date it burns (🔥) and rises to the top board – or to a board
+  marked as extinguishing board. A board shows new fires with a blue number, todos that just arrived with 🚨.
+- **Send back** (↩) puts the fire out and returns the todo to a category of its board; the quick choice moves the
+  reminder (tomorrow, next week …).
 
-### Tag Editor
-![grafik](https://github.com/user-attachments/assets/f3ce61a9-bd75-4a86-9d64-107d27bb0545)
+## Todos
 
-#### Subtasks
-Right below the title you can add subtasks. Subtasks which are marked as done are hidden automatically.
-If you write #rd/#bu/#ye/#gn at the beginning of the subtask it is getting colored accordingly.
+- Title, notes, **reminder** and **due date**, **importance** with 1–5 stars
+- **Checkpoints** (sub tasks) to tick off
+- **Links** to web pages, files and folders, attachments in the database folder; Outlook mails by drag & drop
+- Short ids like `B-12` to find a todo again
+- **Search** across all child boards with a "from X stars" filter, also in deleted todos – with restore
 
-#### Tags
-Tag categories can be defined in the tag editor. The tag category defines the color of the tag.
-![grafik](https://github.com/user-attachments/assets/01bd8b69-7aa2-46ca-873f-5b09c1d8e90c)
-Tags are also suggested which have been used in other tasks.
-If no task uses this tag anymore it is not shown anymore.
+## Tags
 
-#### Priority
-The priority defines the position in the tasks list and also the color of the border.
+Checkpoints starting with a character become coloured tags: e.g. `@call the installer` for people,
+`$power supply 60 W` for shopping. The tag view (#) collects all open points per tag across all todos – handy as a
+shopping or call list.
 
-#### Alert Date
-![grafik](https://github.com/user-attachments/assets/983560c0-832b-4520-9f38-8ff7091ab022)
-Here you can set a time when the task fires up.
-If this happens and it comes up on your master board you can easily add more time and throw it back to the origin board.
-You will also see a notify icon in the task bar which tells you how many new tasks got on fire since your last check.
+![Tag view](images/tags.png)
 
-#### Notes
-A simple note box and below a link section.
-If you do a screenshot, copy a url or file - just enter a name and press enter. It saves it automatically.
-I use a macro in outlook to generate a link to a mail for example.
+## Working together
 
-#### Links
-Below the note section is a list of links. Just copy any url or even a screenshot, write a name and voila you got a link.
+- A database can be **shared**; every person enters their name on their devices.
+- **Hand over**: a todo goes to another person and lands in their **inbox**. Status (open, accepted),
+  **questions** and answers go through the todo; you keep a reference.
+- **I'll take it** for todos on shared project boards.
+- When a handed over todo is done, the person who handed it over is told.
 
-### Task list
-![grafik](https://github.com/user-attachments/assets/9a7a189c-f7a0-40d7-a343-296147a35909)
-Here you can see the tasks which are owned by the board or came up from a child board.
-- The canceled alarm tells you that no alarm is set and it will not come up some day to remind you.
-- The flame tells you whether it got on fire. In that case it is red.
-- There can also be a blue siren which is visible when the task just came up and you haven't clicked on it.
+## Sync without a server
 
-## Other cool things
-- Your data stays your data - no server, no risk
-- It has an auto update function
-- It is possible to sync between multiple devices through your favourite file sharing software like Dropbox, SharePoint or my favourite Syncthing.
-- It is created with the power of AvaloniaUI. So it is only a question of time when the mobile app comes
+Every device writes its own file into a sync folder – Syncthing, OneDrive, Dropbox or a network drive – and reads
+the files of the others. Categories and links added differently on two devices are merged as well; only really
+different changes of the same entry are shown side by side in the editor to choose from. Several databases
+(e.g. work and private) in folders of their own are possible.
 
-# Thanks to
-- [AvaloniaUI](https://avaloniaui.net/)
-- [ReactiveUI](https://www.reactiveui.net/)
-- [Optris/Icons](https://github.com/projektanker/icons.avalonia)
-- [LiteDB](https://www.litedb.org/)
-- [Velopack](https://velopack.io/)
+## Notifications
+
+- A notification as soon as a todo catches fire – once, whichever device you see it on first
+- Tray icon and the number of new todos on the taskbar icon; closing hides the app in the tray
+
+## Phone
+
+TaskFire also runs on Android: boards, todos and editor as pages of their own, swipe to switch, the back button
+goes back one page.
+
+<p>
+  <img src="images/phone-1.png" alt="Todo list on the phone" width="260">
+  <img src="images/phone-2.png" alt="Editor on the phone" width="260">
+</p>
+
+## Installation
+
+- **Windows**: download `TaskFire_<version>_x64-setup.exe` from the
+  [releases](https://github.com/FCUnlimited/TaskFire/releases/latest) and run it. Updates come automatically
+  (with a question, optionally also pre-releases).
+- **Android**: APK on request.
+
+Under **Einstellungen** (⚙) set the sync folder, your name, font size and how long deleted todos are kept.
+
+**Coming from version 0.x**: version 2 is a new development (Tauri instead of Avalonia). Existing databases are
+migrated once, optionally with a searchable archive of the deleted todos; the old version stays available in the
+releases.
+
+## Thanks to
+
+- [Tauri](https://tauri.app/) and [React](https://react.dev/)
+- Version 0.x: [AvaloniaUI](https://avaloniaui.net/), [ReactiveUI](https://www.reactiveui.net/),
+  [LiteDB](https://www.litedb.org/), [Velopack](https://velopack.io/)
