@@ -3,7 +3,7 @@
 A todo app with boards that can have child boards – each with its own todos and categories. When a todo is due
 it **catches fire** and rises to the top board, where you see it. Everything lives in your own files, no server.
 
-[Readme Deutsch](README.md) · [Download (Releases)](https://github.com/FCUnlimited/TaskFire/releases/latest)
+[Readme Deutsch](README.md) · [Download (Releases)](https://github.com/softindustries-de/TaskFire/releases/latest)
 
 The app itself is in German.
 
@@ -67,7 +67,7 @@ goes back one page.
 ## Installation
 
 - **Windows**: download `TaskFire_<version>_x64-setup.exe` from the
-  [releases](https://github.com/FCUnlimited/TaskFire/releases/latest) and run it. Updates come automatically
+  [releases](https://github.com/softindustries-de/TaskFire/releases/latest) and run it. Updates come automatically
   (with a question, optionally also pre-releases).
 - **Android**: APK on request.
 

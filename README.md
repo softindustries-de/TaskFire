@@ -4,7 +4,7 @@ Ein To-do-Programm mit Boards, die Unter-Boards haben können – jedes mit eige
 Wird eine Aufgabe fällig, **fängt sie Feuer** und steigt bis zum obersten Board auf, wo du sie siehst. Alles liegt
 in deinen eigenen Dateien, ohne Server.
 
-[Readme English](readmeEN.md) · [Download (Releases)](https://github.com/FCUnlimited/TaskFire/releases/latest)
+[Readme English](readmeEN.md) · [Download (Releases)](https://github.com/softindustries-de/TaskFire/releases/latest)
 
 ![Hauptansicht mit Boards, Aufgaben und Editor](images/main.png)
 
@@ -66,7 +66,7 @@ Zurück-Taste geht eine Seite zurück.
 
 ## Installation
 
-- **Windows**: In den [Releases](https://github.com/FCUnlimited/TaskFire/releases/latest) die
+- **Windows**: In den [Releases](https://github.com/softindustries-de/TaskFire/releases/latest) die
   `TaskFire_<version>_x64-setup.exe` herunterladen und starten. Updates kommen automatisch (mit Rückfrage,
   optional auch Vorabversionen).
 - **Android**: APK auf Anfrage.
